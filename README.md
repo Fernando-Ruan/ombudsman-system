@@ -34,6 +34,46 @@ O primeiro passo para viabilizar a execução desse projeto é a instalação do
 
 Nos testes realizados com Linux, a não criação do ambiente virtual produziu erros e impossibilitou a instalação do pacote.
 
+## Clonando o projeto
+
+Para obter uma cópia do projeto em sua máquina, é necessário ter o Git instalado.
+
+O código-fonte está disponível no repositório oficial do projeto no GitHub:
+
+[Ombudsman System](https://github.com/Fernando-Ruan/ombudsman-system)
+
+### Clonando o repositório
+
+Abra o terminal e execute o seguinte comando:
+
+```bash
+git clone https://github.com/Fernando-Ruan/ombudsman-system.git
+```
+
+O `git clone` irá baixar uma cópia do repositório, incluindo todos os arquivos, diretórios e o histórico de commits do projeto.
+
+### Acessando o diretório do projeto
+
+Após a clonagem, acesse o diretório criado utilizando o comando:
+
+```bash
+cd ombudsman-system
+```
+
+Para visualizar a organização dos arquivos e diretórios do projeto, podemos utilizar:
+
+```bash
+tree
+```
+
+Ou, caso não tenha o `tree` instalado:
+
+```bash
+ls -la
+```
+
+Com isso, já temos uma cópia local do projeto e podemos prosseguir com a criação do ambiente virtual Python, a instalação das dependências e a configuração do banco de dados por meio do Docker, seguindo as instruções disponibilizadas neste README.
+
 ### 1.1. Criação do ambiente virtual
 
 ```bash
