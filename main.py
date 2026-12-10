@@ -5,7 +5,6 @@ from sys import stderr
 
 '''
         Aluno: Fernando Ruan Barbosa Silva
-        Matrícula: 2623080011
         Instituição: Unifacisa
         Professor: Daniel Abella
         Curso: Sistemas de Informação
