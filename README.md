@@ -1,3 +1,5 @@
+![Ombudsman Demo](assets/ombudsman-demo.gif)
+
 # Sistema de Ouvidoria — Python e MySQL
 
 ## Apresentação
