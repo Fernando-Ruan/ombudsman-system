@@ -43,13 +43,13 @@ def update(cursor: MySQLCursorAbstract, connection: MySQLConnectionAbstract, tar
 						check = cursor.fetchone()
 
 						if not check or check[0] != new_complain:
-							cursor.rollback()
+							connection.rollback()
 							print('\nFailed to update the complaint D=', file=stderr)
 						else:
 							connection.commit()
 							print('\nComplain updated with success =D')
 					elif lines_affected > 1:
-						cursor.rollback()
+						connection.rollback()
 						print('An incident happened! We stopped that attempt to update a complaint.', file=stderr)
 					else:
 						print('\nNo lines affected D=', file=stderr)

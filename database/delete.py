@@ -48,10 +48,10 @@ def delete(cursor: MySQLCursorAbstract, connection: MySQLConnectionAbstract, tar
 							connection.commit()
 							print('\nTarget erased successfully =D')
 						else:
-							cursor.rollback()
+							connection.rollback()
 							print('\nFailed to erase the target D=', file=stderr)
 					elif lines_affected > 1:
-						cursor.rollback()
+						connection.rollback()
 						print('\nAn incident happened! We stopped that attempt to delete a complaint.', file=stderr)
 					else:
 						print('\nNo lines affected D=', file=stderr)

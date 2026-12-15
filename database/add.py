@@ -22,10 +22,10 @@ def add(cursor: MySQLCursorAbstract, connection: MySQLConnectionAbstract) -> int
 					connection.commit()
 					print(f'\nComplaint registered with success in ID {rowid} =D')
 				else:
-					cursor.rollback()
+					connection.rollback()
 					print('\nFailed to add exactly what you want D=', file=stderr)
 			elif lines_affected > 1:
-				cursor.rollback()
+				connection.rollback()
 				print('\nAn incident happened, we stopped that attempt to add a new complaint D=', file=stderr)
 			else:
 				print('\nNo lines affected D=', file=stderr)
